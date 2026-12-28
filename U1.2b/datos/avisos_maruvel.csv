@@ -1,0 +1,307 @@
+orden_id,fecha_aviso,edificio_id,falla_declarada,minutos_guia,paradas,antiguedad_equipo,repuestos,minutos_trabajo
+M0001,2026-01-02,E07,puerta no cierra,45,10,34,2,70
+M0002,2026-01-03,E14,no arranca,95,4,,1,100
+M0003,2026-01-03,E03,no arranca,95,15,8,2,120
+M0004,2026-01-03,E18,para desnivelado,75,9,,4,120
+M0005,2026-01-03,E12,ruido o vibración,60,4,13,1,45
+M0006,2026-01-04,E12,puerta no cierra,45,4,13,0,25
+M0007,2026-01-05,E28,para desnivelado,75,8,4,0,100
+M0008,2026-01-07,E12,para desnivelado,75,4,13,0,85
+M0009,2026-01-08,E07,luz de cabina,20,10,34,2,70
+M0010,2026-01-08,E28,luz de cabina,20,8,4,0,50
+M0011,2026-01-08,E03,puerta no cierra,45,15,8,0,70
+M0012,2026-01-09,E13,botonera,30,6,,0,45
+M0013,2026-01-10,E08,para desnivelado,75,5,40,1,85
+M0014,2026-01-11,E25,puerta no cierra,45,11,12,0,65
+M0015,2026-01-14,E11,botonera,30,14,21,0,70
+M0016,2026-01-17,E14,botonera,30,4,,1,45
+M0017,2026-01-17,E23,no arranca,95,15,31,1,145
+M0018,2026-01-18,E09,ruido o vibración,60,8,21,0,95
+M0019,2026-01-19,E20,puerta no cierra,45,10,22,4,100
+M0020,2026-01-19,E19,no arranca,95,4,34,2,155
+M0021,2026-01-22,E10,puerta no cierra,45,11,43,0,70
+M0022,2026-01-24,E23,para desnivelado,75,15,31,0,110
+M0023,2026-01-24,E26,luz de cabina,20,15,20,1,60
+M0024,2026-01-24,E11,ruido o vibración,60,14,21,0,100
+M0025,2026-01-26,E06,no arranca,95,9,45,0,115
+M0026,2026-01-26,E23,puerta no cierra,45,15,31,1,110
+M0027,2026-01-26,E07,luz de cabina,20,10,34,0,30
+M0028,2026-01-26,E14,no arranca,95,4,,1,110
+M0029,2026-01-27,E16,luz de cabina,20,8,43,0,35
+M0030,2026-01-29,E13,botonera,30,6,,2,60
+M0031,2026-01-29,E25,para desnivelado,75,11,12,2,140
+M0032,2026-01-30,E06,botonera,30,9,45,1,65
+M0033,2026-01-31,E21,puerta no cierra,45,13,19,0,65
+M0034,2026-02-02,E12,botonera,30,4,13,4,75
+M0035,2026-02-02,E24,puerta no cierra,45,15,40,0,90
+M0036,2026-02-04,E07,no arranca,95,10,34,1,125
+M0037,2026-02-07,E28,luz de cabina,20,8,4,0,55
+M0038,2026-02-08,E07,puerta no cierra,45,10,34,1,75
+M0039,2026-02-08,E28,puerta no cierra,45,8,4,1,80
+M0040,2026-02-09,E06,ruido o vibración,60,9,45,1,105
+M0041,2026-02-09,E21,no arranca,95,13,19,0,110
+M0042,2026-02-10,E19,puerta no cierra,45,4,34,0,60
+M0043,2026-02-12,E19,luz de cabina,20,4,34,1,55
+M0044,2026-02-13,E22,ruido o vibración,60,12,,1,85
+M0045,2026-02-15,E21,botonera,30,13,19,0,60
+M0046,2026-02-15,E09,luz de cabina,20,8,21,0,45
+M0047,2026-02-15,E03,puerta no cierra,45,15,8,0,75
+M0048,2026-02-15,E12,no arranca,95,4,13,2,115
+M0049,2026-02-15,E14,botonera,30,4,,1,35
+M0050,2026-02-15,E08,no arranca,95,5,40,1,125
+M0051,2026-02-16,E21,puerta no cierra,45,13,19,1,80
+M0052,2026-02-16,E12,puerta no cierra,45,4,13,1,70
+M0053,2026-02-17,E17,puerta no cierra,45,14,43,0,95
+M0054,2026-02-19,E12,luz de cabina,20,4,13,1,40
+M0055,2026-02-21,E17,luz de cabina,20,14,43,3,105
+M0056,2026-02-21,E02,ruido o vibración,60,5,43,1,115
+M0057,2026-02-23,E08,puerta no cierra,45,5,40,1,60
+M0058,2026-02-24,E12,ruido o vibración,60,4,13,2,90
+M0059,2026-02-26,E24,botonera,30,15,40,1,80
+M0060,2026-02-28,E24,botonera,30,15,40,0,65
+M0061,2026-03-01,E11,botonera,30,14,21,0,60
+M0062,2026-03-02,E09,puerta no cierra,45,8,21,3,100
+M0063,2026-03-03,E06,botonera,30,9,45,0,65
+M0064,2026-03-04,E04,botonera,30,12,22,0,60
+M0065,2026-03-04,E21,ruido o vibración,60,13,19,1,95
+M0066,2026-03-05,E21,ruido o vibración,60,13,19,2,105
+M0067,2026-03-06,E26,ruido o vibración,60,15,20,1,95
+M0068,2026-03-07,E24,luz de cabina,20,15,40,1,65
+M0069,2026-03-07,E26,ruido o vibración,60,15,20,1,110
+M0070,2026-03-08,E25,para desnivelado,75,11,12,0,105
+M0071,2026-03-08,E02,botonera,30,5,43,0,70
+M0072,2026-03-12,E02,para desnivelado,75,5,43,0,105
+M0073,2026-03-14,E02,puerta no cierra,45,5,43,1,100
+M0074,2026-03-16,E07,puerta no cierra,45,10,34,2,90
+M0075,2026-03-18,E07,para desnivelado,75,10,34,1,105
+M0076,2026-03-19,E15,no arranca,95,12,13,0,110
+M0077,2026-03-20,E19,puerta no cierra,45,4,34,0,70
+M0078,2026-03-22,E01,botonera,30,7,12,2,65
+M0079,2026-03-22,E04,luz de cabina,20,12,22,1,50
+M0080,2026-03-23,E23,luz de cabina,20,15,31,0,70
+M0081,2026-03-25,E09,botonera,30,8,21,1,70
+M0082,2026-03-26,E07,puerta no cierra,45,10,34,1,75
+M0083,2026-03-27,E24,ruido o vibración,60,15,40,1,100
+M0084,2026-03-27,E02,puerta no cierra,45,5,43,0,90
+M0085,2026-03-31,E28,luz de cabina,20,8,4,0,40
+M0086,2026-03-31,E02,puerta no cierra,45,5,43,2,115
+M0087,2026-04-02,E09,puerta no cierra,45,8,21,1,95
+M0088,2026-04-02,E25,luz de cabina,20,11,12,1,55
+M0089,2026-04-02,E25,puerta no cierra,45,11,12,0,60
+M0090,2026-04-02,E02,no arranca,95,5,43,1,140
+M0091,2026-04-05,E13,puerta no cierra,45,6,,0,50
+M0092,2026-04-06,E23,puerta no cierra,45,15,31,0,80
+M0093,2026-04-06,E18,puerta no cierra,45,9,,1,85
+M0094,2026-04-07,E21,ruido o vibración,60,13,19,0,75
+M0095,2026-04-07,E27,puerta no cierra,45,15,31,2,85
+M0096,2026-04-07,E23,botonera,30,15,31,1,75
+M0097,2026-04-07,E23,luz de cabina,20,15,31,0,50
+M0098,2026-04-07,E18,ruido o vibración,60,9,,1,75
+M0099,2026-04-09,E09,para desnivelado,75,8,21,1,115
+M0100,2026-04-10,E01,para desnivelado,75,7,12,0,90
+M0101,2026-04-11,E24,para desnivelado,75,15,40,3,130
+M0102,2026-04-11,E18,ruido o vibración,60,9,,0,60
+M0103,2026-04-12,E25,puerta no cierra,45,11,12,1,65
+M0104,2026-04-13,E18,para desnivelado,75,9,,0,75
+M0105,2026-04-14,E23,botonera,30,15,31,0,80
+M0106,2026-04-14,E15,no arranca,95,12,13,0,105
+M0107,2026-04-15,E07,ruido o vibración,60,10,34,0,70
+M0108,2026-04-15,E20,puerta no cierra,45,10,22,1,80
+M0109,2026-04-15,E09,puerta no cierra,45,8,21,1,85
+M0110,2026-04-17,E28,puerta no cierra,45,8,4,1,80
+M0111,2026-04-17,E12,ruido o vibración,60,4,13,0,35
+M0112,2026-04-19,E14,no arranca,95,4,,2,110
+M0113,2026-04-20,E27,puerta no cierra,45,15,31,1,90
+M0114,2026-04-21,E01,puerta no cierra,45,7,12,1,60
+M0115,2026-04-21,E12,botonera,30,4,13,1,45
+M0116,2026-04-21,E02,luz de cabina,20,5,43,4,115
+M0117,2026-04-22,E01,luz de cabina,20,7,12,1,35
+M0118,2026-04-23,E18,botonera,30,9,,1,50
+M0119,2026-04-23,E27,luz de cabina,20,15,31,1,60
+M0120,2026-04-25,E20,para desnivelado,75,10,22,0,90
+M0121,2026-04-27,E23,no arranca,95,15,31,1,125
+M0122,2026-04-27,E24,para desnivelado,75,15,40,2,145
+M0123,2026-04-30,E05,no arranca,95,13,6,2,140
+M0124,2026-05-03,E17,para desnivelado,75,14,43,0,110
+M0125,2026-05-05,E14,luz de cabina,20,4,,2,45
+M0126,2026-05-06,E02,botonera,30,5,43,0,70
+M0127,2026-05-09,E09,botonera,30,8,21,0,70
+M0128,2026-05-11,E14,ruido o vibración,60,4,,1,80
+M0129,2026-05-11,E02,ruido o vibración,60,5,43,2,130
+M0130,2026-05-11,E14,para desnivelado,75,4,,1,85
+M0131,2026-05-12,E02,botonera,30,5,43,2,90
+M0132,2026-05-15,E16,puerta no cierra,45,8,43,0,75
+M0133,2026-05-16,E21,botonera,30,13,19,1,60
+M0134,2026-05-16,E25,ruido o vibración,60,11,12,0,70
+M0135,2026-05-17,E07,puerta no cierra,45,10,34,0,55
+M0136,2026-05-18,E09,botonera,30,8,21,1,90
+M0137,2026-05-18,E03,puerta no cierra,45,15,8,1,60
+M0138,2026-05-19,E22,puerta no cierra,45,12,,1,65
+M0139,2026-05-22,E18,puerta no cierra,45,9,,0,70
+M0140,2026-05-23,E24,puerta no cierra,45,15,40,0,70
+M0141,2026-05-23,E07,puerta no cierra,45,10,34,0,60
+M0142,2026-05-23,E25,puerta no cierra,45,11,12,0,75
+M0143,2026-05-24,E15,botonera,30,12,13,1,55
+M0144,2026-05-25,E03,luz de cabina,20,15,8,1,70
+M0145,2026-05-26,E05,luz de cabina,20,13,6,1,45
+M0146,2026-05-27,E27,botonera,30,15,31,1,80
+M0147,2026-05-27,E07,no arranca,95,10,34,0,110
+M0148,2026-05-28,E06,ruido o vibración,60,9,45,0,90
+M0149,2026-05-28,E09,puerta no cierra,45,8,21,0,85
+M0150,2026-05-28,E25,luz de cabina,20,11,12,0,35
+M0151,2026-05-29,E26,botonera,30,15,20,1,70
+M0152,2026-05-30,E14,para desnivelado,75,4,,1,95
+M0153,2026-05-30,E23,ruido o vibración,60,15,31,1,105
+M0154,2026-06-02,E28,para desnivelado,75,8,4,1,110
+M0155,2026-06-02,E15,ruido o vibración,60,12,13,1,75
+M0156,2026-06-03,E05,ruido o vibración,60,13,6,0,60
+M0157,2026-06-03,E16,no arranca,95,8,43,0,105
+M0158,2026-06-03,E14,puerta no cierra,45,4,,0,50
+M0159,2026-06-06,E19,botonera,30,4,34,2,75
+M0160,2026-06-07,E01,para desnivelado,75,7,12,2,80
+M0161,2026-06-07,E16,para desnivelado,75,8,43,0,70
+M0162,2026-06-07,E10,para desnivelado,75,11,43,1,95
+M0162,2026-06-07,E10,para desnivelado,75,11,43,1,95
+M0163,2026-06-07,E10,puerta no cierra,45,11,43,0,70
+M0164,2026-06-08,E22,puerta no cierra,45,12,,3,85
+M0165,2026-06-08,E05,para desnivelado,75,13,6,1,95
+M0166,2026-06-09,E03,luz de cabina,20,15,8,0,35
+M0167,2026-06-11,E17,botonera,30,14,43,1,95
+M0168,2026-06-14,E09,puerta no cierra,45,8,21,1,90
+M0168,2026-06-14,E09,puerta no cierra,45,8,21,1,90
+M0169,2026-06-14,E12,ruido o vibración,60,4,13,2,80
+M0170,2026-06-15,E19,luz de cabina,20,4,34,0,35
+M0171,2026-06-15,E11,ruido o vibración,60,14,21,1,105
+M0172,2026-06-15,E28,para desnivelado,75,8,4,1,105
+M0173,2026-06-17,E19,ruido o vibración,60,4,34,1,95
+M0174,2026-06-17,E12,puerta no cierra,45,4,13,1,35
+M0175,2026-06-19,E18,para desnivelado,75,9,,0,85
+M0176,2026-06-19,E26,puerta no cierra,45,15,20,0,80
+M0177,2026-06-21,E22,no arranca,95,12,,0,105
+M0178,2026-06-23,E12,para desnivelado,75,4,13,1,95
+M0179,2026-06-23,E08,puerta no cierra,45,5,40,0,60
+M0180,2026-06-24,E20,ruido o vibración,60,10,22,1,85
+M0181,2026-06-25,E14,puerta no cierra,45,4,,1,60
+M0182,2026-06-26,E20,botonera,30,10,22,2,60
+M0183,2026-06-29,E10,puerta no cierra,45,11,43,1,70
+M0184,2026-06-29,E05,botonera,30,13,6,0,40
+M0185,2026-07-03,E13,botonera,30,6,,0,55
+M0186,2026-07-03,E09,puerta no cierra,45,8,21,3,120
+M0187,2026-07-03,E23,no arranca,95,15,31,2,145
+M0188,2026-07-06,E19,luz de cabina,20,4,34,0,50
+M0189,2026-07-06,E05,ruido o vibración,60,13,6,0,70
+M0190,2026-07-06,E12,ruido o vibración,60,4,13,0,55
+M0191,2026-07-08,E01,luz de cabina,20,7,12,1,40
+M0192,2026-07-09,E28,puerta no cierra,45,8,4,0,70
+M0193,2026-07-09,E16,botonera,30,8,43,1,60
+M0194,2026-07-10,E19,para desnivelado,75,4,34,0,90
+M0195,2026-07-11,E01,no arranca,95,7,12,2,105
+M0196,2026-07-12,E01,botonera,30,7,12,1,45
+M0197,2026-07-14,E20,puerta no cierra,45,10,22,0,65
+M0198,2026-07-15,E14,no arranca,95,4,,0,90
+M0199,2026-07-22,E24,puerta no cierra,45,15,40,0,70
+M0200,2026-07-23,E14,ruido o vibración,60,4,,0,65
+M0201,2026-07-25,E04,botonera,30,12,22,1,55
+M0202,2026-07-26,E09,ruido o vibración,60,8,21,0,90
+M0203,2026-07-26,E18,ruido o vibración,60,9,,1,75
+M0204,2026-07-30,E24,botonera,30,15,40,1,80
+M0205,2026-07-30,E27,ruido o vibración,60,15,31,2,125
+M0206,2026-07-30,E12,botonera,30,4,13,0,50
+M0207,2026-08-02,E17,puerta no cierra,45,14,43,0,100
+M0208,2026-08-02,E03,para desnivelado,75,15,8,0,95
+M0209,2026-08-02,E12,para desnivelado,75,4,13,1,75
+M0210,2026-08-02,E24,ruido o vibración,60,15,40,3,135
+M0211,2026-08-04,E14,botonera,30,4,,0,35
+M0212,2026-08-04,E11,ruido o vibración,60,14,21,0,105
+M0213,2026-08-06,E10,no arranca,95,11,43,0,115
+M0214,2026-08-06,E23,puerta no cierra,45,15,31,0,70
+M0215,2026-08-06,E12,para desnivelado,75,4,13,2,85
+M0216,2026-08-10,E06,botonera,30,9,45,3,110
+M0217,2026-08-12,E06,botonera,30,9,45,0,60
+M0218,2026-08-12,E16,luz de cabina,20,8,43,1,65
+M0219,2026-08-15,E25,luz de cabina,20,11,12,0,60
+M0220,2026-08-16,E22,ruido o vibración,60,12,,0,90
+M0221,2026-08-16,E21,no arranca,95,13,19,1,125
+M0222,2026-08-17,E21,ruido o vibración,60,13,19,1,90
+M0223,2026-08-17,E19,puerta no cierra,45,4,34,0,60
+M0224,2026-08-18,E13,ruido o vibración,60,6,,0,65
+M0225,2026-08-18,E22,no arranca,95,12,,0,105
+M0226,2026-08-18,E23,no arranca,95,15,31,0,130
+M0227,2026-08-19,E27,ruido o vibración,60,15,31,0,80
+M0228,2026-08-21,E01,para desnivelado,75,7,12,1,80
+M0229,2026-08-21,E08,no arranca,95,5,40,0,95
+M0230,2026-08-21,E25,puerta no cierra,45,11,12,0,80
+M0231,2026-08-22,E05,no arranca,95,13,6,1,120
+M0232,2026-08-22,E05,no arranca,95,13,6,0,115
+M0233,2026-08-25,E09,botonera,30,8,21,1,95
+M0234,2026-08-26,E28,puerta no cierra,45,8,4,0,75
+M0235,2026-08-27,E23,no arranca,95,15,31,0,125
+M0236,2026-08-28,E16,ruido o vibración,60,8,43,0,80
+M0237,2026-08-30,E20,ruido o vibración,60,10,22,1,65
+M0238,2026-09-01,E16,puerta no cierra,45,8,43,1,80
+M0239,2026-09-01,E28,ruido o vibración,60,8,4,1,105
+M0240,2026-09-02,E13,luz de cabina,20,6,,0,30
+M0241,2026-09-09,E16,puerta no cierra,45,8,43,0,55
+M0242,2026-09-10,E13,botonera,30,6,,0,35
+M0243,2026-09-11,E07,para desnivelado,75,10,34,1,95
+M0244,2026-09-12,E09,puerta no cierra,45,8,21,1,90
+M0244,2026-09-12,E09,puerta no cierra,45,8,21,1,90
+M0245,2026-09-12,E14,ruido o vibración,60,4,,1,65
+M0246,2026-09-12,E06,botonera,30,9,45,1,80
+M0247,2026-09-13,E24,ruido o vibración,60,15,40,0,100
+M0247,2026-09-13,E24,ruido o vibración,60,15,40,0,100
+M0248,2026-09-13,E07,no arranca,95,10,34,2,130
+M0249,2026-09-14,E01,ruido o vibración,60,7,12,0,55
+M0250,2026-09-14,E28,puerta no cierra,45,8,4,1,85
+M0251,2026-09-15,E13,puerta no cierra,45,6,,1,55
+M0252,2026-09-17,E23,puerta no cierra,45,15,31,1,95
+M0253,2026-09-18,E17,botonera,30,14,43,1,100
+M0254,2026-09-19,E05,para desnivelado,75,13,6,0,100
+M0254,2026-09-19,E05,para desnivelado,75,13,6,0,100
+M0255,2026-09-20,E02,botonera,30,5,43,1,55
+M0256,2026-09-21,E18,no arranca,95,9,,1,105
+M0257,2026-09-21,E21,no arranca,95,13,19,1,130
+M0258,2026-09-21,E12,botonera,30,4,13,0,25
+M0259,2026-09-21,E01,ruido o vibración,60,7,12,0,65
+M0260,2026-09-22,E11,no arranca,95,14,21,3,155
+M0261,2026-09-23,E14,botonera,30,4,,1,45
+M0262,2026-09-26,E10,puerta no cierra,45,11,43,2,105
+M0263,2026-09-28,E27,para desnivelado,75,15,31,0,90
+M0264,2026-09-28,E23,puerta no cierra,45,15,31,1,85
+M0265,2026-09-28,E24,puerta no cierra,45,15,40,0,80
+M0266,2026-09-30,E02,puerta no cierra,45,5,43,1,90
+M0267,2026-10-03,E20,no arranca,95,10,22,0,100
+M0268,2026-10-04,E04,ruido o vibración,60,12,22,1,85
+M0269,2026-10-04,E25,luz de cabina,20,11,12,0,60
+M0270,2026-10-06,E25,puerta no cierra,45,11,12,1,120
+M0271,2026-10-06,E07,puerta no cierra,45,10,34,2,85
+M0272,2026-10-06,E24,puerta no cierra,45,15,40,0,75
+M0273,2026-10-07,E02,puerta no cierra,45,5,43,1,90
+M0274,2026-10-07,E19,puerta no cierra,45,4,34,1,80
+M0275,2026-10-08,E11,puerta no cierra,45,14,21,0,90
+M0276,2026-10-08,E10,luz de cabina,20,11,43,0,60
+M0277,2026-10-09,E01,puerta no cierra,45,7,12,0,40
+M0278,2026-10-10,E18,luz de cabina,20,9,,0,35
+M0279,2026-10-10,E23,puerta no cierra,45,15,31,0,75
+M0280,2026-10-11,E11,para desnivelado,75,14,21,2,125
+M0281,2026-10-11,E18,no arranca,95,9,,3,130
+M0282,2026-10-11,E06,ruido o vibración,60,9,45,0,100
+M0283,2026-10-12,E16,botonera,30,8,43,1,65
+M0284,2026-10-12,E15,botonera,30,12,13,0,45
+M0285,2026-10-18,E09,puerta no cierra,45,8,21,0,80
+M0286,2026-10-18,E28,luz de cabina,20,8,4,3,75
+M0287,2026-10-19,E25,no arranca,95,11,12,0,100
+M0288,2026-10-19,E11,puerta no cierra,45,14,21,0,80
+M0289,2026-10-21,E25,ruido o vibración,60,11,12,3,130
+M0290,2026-10-22,E27,puerta no cierra,45,15,31,4,120
+M0291,2026-10-23,E13,ruido o vibración,60,6,,0,65
+M0292,2026-10-23,E11,no arranca,95,14,21,0,110
+M0293,2026-10-24,E08,botonera,30,5,40,2,55
+M0294,2026-10-27,E03,botonera,30,15,8,0,85
+M0295,2026-10-27,E14,puerta no cierra,45,4,,0,60
+M0296,2026-10-27,E27,para desnivelado,75,15,31,0,100
+M0297,2026-10-27,E17,para desnivelado,75,14,43,0,120
+M0298,2026-10-30,E02,botonera,30,5,43,0,55
+M0299,2026-10-30,E12,puerta no cierra,45,4,13,1,45
+M0300,2026-10-31,E02,para desnivelado,75,5,43,1,110
+M0300,2026-10-31,E02,para desnivelado,75,5,43,1,110
