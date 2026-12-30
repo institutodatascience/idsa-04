@@ -148,7 +148,7 @@ def linea_de_tiempo():
     """Los cuatro tramos de la unidad (figura 4 de la lección)."""
     print("abr 2025 ───── nov │ dic ── feb │ mar ── may │ jun ── sep 2026\n"
           "     APRENDER      │   ELEGIR   │  APARTADO  │    COMPROBAR\n"
-          "   entrenamiento   │ validación │   (U1.4)   │ test, una vez")
+          "   entrenamiento   │ validación │  (U1.4b)   │ test, una vez")
 
 
 def diez_compras():
