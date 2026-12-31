@@ -54,10 +54,9 @@ def _versiones():
     if (v_pd, v_sk) == ((3, 1, 2), (1, 10, 0)):
         print(f"✅ Versiones: {tuyas}, las mismas del curso.")
     else:
-        print(f"✅ Versiones: {tuyas}. El curso usa pandas 3.1.2 y "
-              "scikit-learn 1.10.0; si un número no coincide con el texto, "
-              "mirá la nota «Si un número no coincide», arriba de esta "
-              "celda.")
+        print(f"⚠️ Versiones: {tuyas}. El curso usa pandas 3.1.2 y "
+              "scikit-learn 1.10.0. Mirá la nota «Si algo no coincide», "
+              "arriba de esta celda.")
 
 
 # Nombres que también usan otras celdas: solos no borran un ejercicio.
